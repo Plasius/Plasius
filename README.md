@@ -1,7 +1,5 @@
 ### Attila Edmond Izsák · Business Informatics Engineer, Budapest
 
-I build software with AI agents and take responsibility for what ships. I write the task and what "done" means, answer the agents when they get stuck, and accept only what I have checked on the real system. My pre-AI developer background (Java, Android, Python) is how I audit their work.
-
 ## Featured projects
 
 <table>
@@ -30,7 +28,3 @@ Ride real Budapest streets in Google Street View from my own exercise bike: it c
 </td>
 </tr>
 </table>
-
-Also live: [donatkuti.com](https://donatkuti.com) · [mirai-works.eu](https://mirai-works.eu)
-
-[LinkedIn](https://linkedin.com/in/izsak-attila)
