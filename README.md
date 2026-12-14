@@ -31,6 +31,6 @@ Ride real Budapest streets in Google Street View from my own exercise bike: it c
 </tr>
 </table>
 
-Also live: [doohpamin.com](https://doohpamin.com) · [donatkuti.com](https://donatkuti.com) · [mirai-works.eu](https://mirai-works.eu)
+Also live: [donatkuti.com](https://donatkuti.com) · [mirai-works.eu](https://mirai-works.eu)
 
 [LinkedIn](https://linkedin.com/in/izsak-attila)
